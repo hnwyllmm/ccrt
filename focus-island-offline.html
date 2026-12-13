@@ -1,0 +1,2684 @@
+<!doctype html>
+<html lang="zh-CN" data-portable="true">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f8f6">
+  <title>专注小岛 · 儿童认知练习</title>
+  <style>
+:root {
+  color-scheme: light;
+  --canvas: #faf9f6;
+  --paper: #fff;
+  --ink: #28243a;
+  --muted: #646076;
+  --line: #ebe8f0;
+  --purple: #6040be;
+  --purple-dark: #4b2d9c;
+  --soft-purple: #efe9ff;
+  --green: #23745b;
+  --green-bg: #e3f4eb;
+  --orange: #994f28;
+  --orange-bg: #ffeddf;
+  --yellow: #825506;
+  --yellow-bg: #fff2d3;
+  --red: #9f453c;
+  --red-bg: #fceae7;
+  --radius: 20px;
+  --sidebar-width: 232px;
+  --hero-image: url("data:image/webp;base64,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");
+  font-family: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--ink); }
+button, select, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+a { color: var(--purple-dark); }
+:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
+main:focus { outline: none; }
+h1, h2, h3, p { margin: 0; }
+svg { display: block; flex: none; }
+[hidden] { display: none !important; }
+
+.app-shell { min-height: 100vh; display: grid; grid-template-columns: var(--sidebar-width) minmax(0, 1fr); }
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  background: var(--paper);
+  border-right: 1px solid var(--line);
+  padding: 30px 18px 24px;
+}
+.logo {
+  appearance: none;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  text-align: start;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: fit-content;
+  padding: 0;
+  margin: 0 9px 41px;
+}
+.logo-emblem {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  color: #fff;
+  background: var(--purple);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 3px 7px #6040be25;
+}
+.logo-name { font-size: 18px; font-weight: 800; letter-spacing: .04em; display: block; }
+.logo-caption { color: var(--muted); font-size: 11px; letter-spacing: .06em; display: block; margin-top: 3px; }
+.side-nav { display: grid; gap: 6px; }
+.nav-button {
+  padding: 12px 14px;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-radius: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 650;
+  text-align: left;
+  white-space: nowrap;
+}
+.nav-button:hover { background: #f7f5fb; color: var(--purple-dark); }
+.nav-button[aria-current="page"] { background: var(--soft-purple); color: var(--purple-dark); font-weight: 750; }
+.sidebar-bottom { margin-top: auto; padding: 13px 0 0; border-top: 1px solid var(--line); }
+.local-note { display: flex; align-items: center; gap: 8px; margin: 8px 0 0 14px; font-size: 11px; color: var(--muted); }
+.local-note svg { color: #77708d; }
+
+.workspace { min-width: 0; }
+.topbar {
+  min-height: 80px;
+  max-width: 1332px;
+  margin: 0 auto;
+  padding: 0 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.page-title { font-size: 19px; line-height: 1.4; font-weight: 780; letter-spacing: .015em; }
+.main { max-width: 1332px; margin: 0 auto; padding: 1px 42px 36px; }
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 11px;
+  min-height: 44px;
+  padding: 9px 15px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.35;
+  background: var(--paper);
+  text-decoration: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: background-color .16s, border-color .16s, box-shadow .16s, transform .16s;
+}
+.btn:disabled { opacity: .46; }
+.btn:not(:disabled):active { transform: translateY(1px); }
+.btn.primary { background: var(--purple); color: white; }
+.btn.primary:not(:disabled):hover { background: var(--purple-dark); box-shadow: 0 3px 10px #4b2d9c24; }
+.btn.secondary { background: var(--paper); border-color: #e5e0ee; }
+.btn.secondary:not(:disabled):hover { border-color: #b8a9df; background: #fdfbff; }
+.btn.subtle { background: var(--soft-purple); color: var(--purple-dark); }
+.btn.subtle:not(:disabled):hover { background: #e6dcfc; }
+.btn.text { background: transparent; color: var(--purple-dark); }
+.btn.text:not(:disabled):hover { background: var(--soft-purple); }
+.btn.small { min-height: 36px; padding: 6px 11px; font-size: 12px; }
+.btn.icon { min-width: 42px; padding: 8px; }
+
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 310px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #eae4fc;
+  border: 1px solid #e7defb;
+  border-radius: 26px;
+  padding: 32px 37px;
+}
+.hero-art {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 62%;
+  z-index: -1;
+  background-image: var(--hero-image);
+  background-repeat: no-repeat;
+  background-size: auto 105%;
+  background-position: right 23px center;
+  mask-image: linear-gradient(to right, transparent, #000 26%);
+}
+.hero-copy { max-width: 50%; }
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #51359f;
+  background: #f5f0ff;
+  border: 1px solid #fff9;
+  padding: 5px 10px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .045em;
+}
+.hero h2 {
+  font-size: clamp(35px, 4.2vw, 60px);
+  font-weight: 850;
+  letter-spacing: -.045em;
+  line-height: 1.16;
+  margin-top: 13px;
+  color: #2d2345;
+}
+.hero p { color: #554e6d; font-size: 14px; line-height: 1.65; margin-top: 12px; }
+.hero .btn { margin-top: 21px; padding-inline: 17px; }
+.hero .btn svg:first-child { fill: currentColor; stroke-width: 1.6; }
+
+.dashboard-section { margin-top: 29px; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin-bottom: 14px; }
+.section-heading h2 { font-size: 23px; font-weight: 800; letter-spacing: -.025em; }
+.section-heading p { font-size: 13px; color: var(--muted); }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.exercise-card {
+  appearance: none;
+  background: var(--paper);
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  box-shadow: 0 2px 3px #29243a04;
+  min-width: 0;
+  min-height: 182px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.exercise-card:hover { transform: translateY(-3px); border-color: var(--tint); box-shadow: 0 7px 22px #29243a09; }
+.exercise-card:active { transform: translateY(0); }
+.tone-violet { --tone: var(--purple-dark); --tint: var(--soft-purple); }
+.tone-green { --tone: var(--green); --tint: var(--green-bg); }
+.tone-orange { --tone: var(--orange); --tint: var(--orange-bg); }
+.tone-yellow { --tone: var(--yellow); --tint: var(--yellow-bg); }
+.icon-tile {
+  width: 45px;
+  height: 45px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  color: var(--tone, var(--purple));
+  background: var(--tint, var(--soft-purple));
+  flex: none;
+}
+.icon-tile.large { width: 59px; height: 59px; border-radius: 17px; }
+.card-top { display: flex; justify-content: space-between; align-items: start; width: 100%; gap: 8px; }
+.time-label {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+  background: #f6f4f8;
+  border-radius: 30px;
+  padding: 4px 7px;
+  line-height: 1.35;
+}
+.card-title { display: block; font-size: 18px; font-weight: 800; margin: 10px 0 5px; line-height: 1.35; }
+.card-desc { display: block; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.card-link { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 750; color: var(--tone); margin-top: auto; padding-top: 14px; }
+.exam-feature {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 19px 21px;
+  border: 1px solid #f1e4c6;
+  border-radius: var(--radius);
+  background: #fff9ed;
+}
+.exam-feature-copy { flex: 1; }
+.exam-feature h2 { font-size: 18px; font-weight: 790; margin-bottom: 4px; }
+.exam-feature p { color: #665a44; font-size: 13px; line-height: 1.6; }
+.exam-feature .btn { color: #684a16; border-color: #eee0bf; }
+.resume-card {
+  margin-top: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 17px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.resume-card strong { color: var(--ink); }
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 3px #29243a04;
+}
+.subpage { max-width: 870px; margin: 4px auto 0; }
+.subpage.wide { max-width: 1050px; }
+.back-link { margin: 0 0 11px -8px; }
+.page-intro { padding: 29px; margin-bottom: 18px; }
+.intro-heading { display: flex; align-items: center; gap: 15px; }
+.intro-heading h2 { font-size: 29px; line-height: 1.35; letter-spacing: -.035em; }
+.intro-heading p, .intro-copy { margin-top: 5px; font-size: 14px; color: var(--muted); line-height: 1.65; }
+.intro-copy { margin-top: 17px; }
+.setup-panel { padding: 26px 29px 29px; }
+.setup-panel h3 { font-size: 16px; margin-bottom: 10px; }
+.setup-group + .setup-group { margin-top: 21px; }
+.option-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.option-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.setup-option {
+  padding: 12px;
+  text-align: left;
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #e7e2ed;
+  border-radius: 12px;
+  min-height: 67px;
+}
+.setup-option:hover { border-color: #bba9e6; }
+.setup-option[aria-pressed="true"] { color: var(--purple-dark); border-color: #987cdb; background: #f6f1ff; }
+.setup-option span { font-size: 12px; color: var(--muted); line-height: 1.45; }
+.setup-actions { display: flex; align-items: center; gap: 14px; margin-top: 23px; flex-wrap: wrap; }
+.setup-actions p { color: var(--muted); font-size: 12px; line-height: 1.65; }
+.transfer-note, .demo-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: #f1ebfb;
+  color: #503778;
+  line-height: 1.6;
+  font-size: 13px;
+}
+.transfer-note { margin-top: 14px; }
+.transfer-note strong { margin-right: 4px; }
+.demo-hint { margin-bottom: 15px; }
+.transfer-note svg, .demo-hint svg { margin-top: 2px; }
+
+.session-shell { overflow: hidden; }
+.session-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 18px 23px; border-bottom: 1px solid var(--line); }
+.session-title { display: flex; align-items: center; gap: 10px; }
+.session-title h2 { font-size: 19px; line-height: 1.25; }
+.session-title small { display: block; color: var(--muted); margin-top: 3px; font-size: 12px; }
+.session-meta { display: flex; align-items: center; gap: 8px; }
+.session-meta .time-label { font-weight: 750; font-size: 14px; padding: 7px 11px; font-variant-numeric: tabular-nums; }
+.session-body { padding: 22px 24px 26px; }
+.session-body.center { text-align: center; }
+.session-body h3 { font-size: 21px; line-height: 1.4; }
+.session-instruction { margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.progress-track { display: block; appearance: none; width: 100%; height: 7px; border: 0; border-radius: 20px; background: #f0ecf6; overflow: hidden; accent-color: var(--purple); }
+.progress-track::-webkit-progress-bar { background: #f0ecf6; border-radius: 20px; }
+.progress-track::-webkit-progress-value { background: #9073d9; border-radius: 20px; }
+.progress-track::-moz-progress-bar { background: #9073d9; border-radius: 20px; }
+.session-body > .progress-track { margin: 16px 0 21px; }
+.shape-grid {
+  margin: 0 auto;
+  max-width: 415px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+.shape-grid.five { grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 475px; }
+.shape-button {
+  display: grid;
+  place-items: center;
+  height: clamp(46px, 8vh, 65px);
+  border: 1px solid #e9e3f2;
+  border-radius: 13px;
+  background: #f8f6fc;
+  color: #695592;
+}
+.shape-button:hover:not(:disabled) { background: #f1e9fc; border-color: #beaddc; }
+.shape-button[data-shape="Star"] { color: #7652c6; }
+.shape-button.is-hit { background: var(--green-bg); color: var(--green); border-color: #bce0cb; }
+.shape-button.is-miss { background: var(--red-bg); color: var(--red); border-color: #f0ccc4; }
+.session-foot { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 26px; margin-top: 14px; font-size: 13px; color: var(--muted); }
+.feedback { margin-top: 8px; line-height: 1.5; min-height: 23px; font-weight: 730; color: var(--purple-dark); font-size: 14px; }
+
+.digits { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 7px; min-height: 67px; margin: 17px 0; }
+.digit {
+  width: clamp(36px, 8vw, 54px);
+  height: clamp(44px, 9vw, 60px);
+  border: 1px solid #e6dafa;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  font-weight: 800;
+  background: #f5efff;
+  color: var(--purple-dark);
+  font-variant-numeric: tabular-nums;
+}
+.digit.blank { border-style: dashed; color: #82788f; background: #fbf9fd; }
+.keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; max-width: 235px; margin: 0 auto; }
+.keypad button { font-size: 18px; }
+.control-stimulus {
+  margin: 0 auto 15px;
+  max-width: 390px;
+  min-height: 146px;
+  background: #f8f6fc;
+  border-radius: 17px;
+  padding: 18px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 7px;
+  font-weight: 770;
+  font-size: 18px;
+}
+.control-stimulus.go { color: var(--green); background: var(--green-bg); }
+.control-stimulus.stop { color: var(--red); background: var(--red-bg); }
+.control-stimulus.blank { color: var(--muted); }
+
+.exam-layout { display: grid; grid-template-columns: minmax(0, 1fr) 185px; gap: 19px; align-items: start; }
+.exam-question {
+  min-height: 87px;
+  font-size: 20px;
+  font-weight: 750;
+  margin: 8px 0 13px;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+.exam-question.math { font-size: clamp(27px, 5vw, 41px); display: flex; align-items: center; font-variant-numeric: tabular-nums; }
+.answer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.answer {
+  text-align: left;
+  justify-content: start;
+  min-width: 0;
+  white-space: normal;
+  min-height: 52px;
+}
+.answer[aria-pressed="true"] { border-color: #9d83d8; background: #f2ebff; color: var(--purple-dark); }
+.answer .choice-key {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 25px;
+  border-radius: 7px;
+  color: var(--muted);
+  background: #f2eff6;
+  font-size: 12px;
+  font-weight: 750;
+}
+.answer[aria-pressed="true"] .choice-key { background: #e7dafa; color: var(--purple-dark); }
+.exam-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 16px; }
+.question-map { border: 1px solid var(--line); background: #fcfbfe; border-radius: 15px; padding: 12px; }
+.question-map h3 { font-size: 14px; margin-bottom: 9px; }
+.question-map .btn { width: 100%; margin-top: 12px; }
+.map-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+.map-cell { background: white; border: 1px solid #e8e2ee; color: var(--muted); min-height: 33px; font-size: 12px; padding: 3px; border-radius: 7px; font-weight: 700; display: grid; place-content: center; justify-items: center; gap: 0; }
+.map-cell.done { background: #e6f4ed; color: var(--green); border-color: #cfebda; }
+.map-cell.flagged { background: var(--yellow-bg); color: var(--yellow); border-color: #f4dfb1; }
+.map-cell[aria-current="step"] { outline: 2px solid var(--purple); outline-offset: 1px; }
+.map-legend { display: grid; gap: 4px; margin-top: 10px; font-size: 11px; color: var(--muted); }
+.map-legend span { display: flex; gap: 5px; align-items: center; }
+.map-legend span:first-child svg { color: var(--green); }
+.map-legend span:last-child svg { color: var(--yellow); }
+
+.record-title { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 16px; }
+.record-title h2 { font-size: 25px; letter-spacing: -.025em; }
+.record-title p { margin-top: 6px; font-size: 13px; line-height: 1.65; color: var(--muted); }
+.result-head { text-align: center; padding: 29px 20px 21px; }
+.result-head .icon-tile { margin: 0 auto 10px; }
+.result-head h2 { font-size: 27px; }
+.result-head p { margin-top: 4px; color: var(--muted); }
+.stat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; padding: 0 24px; }
+.stat-tile { background: #f7f4fb; border-radius: 13px; padding: 13px 6px; min-width: 0; text-align: center; }
+.stat-tile strong { font-size: clamp(20px, 4vw, 28px); font-weight: 800; color: var(--purple-dark); font-variant-numeric: tabular-nums; }
+.stat-tile span { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
+.result-info { margin: 15px 24px 0; padding: 12px; border-radius: 12px; background: #faf8f2; font-size: 13px; line-height: 1.6; color: #655c4c; }
+.result-info.warning { background: var(--red-bg); color: var(--red); }
+.result-actions { display: flex; justify-content: center; gap: 9px; flex-wrap: wrap; padding: 20px; }
+.review { border-top: 1px solid var(--line); padding: 16px 22px 20px; font-size: 14px; }
+.review summary { cursor: pointer; font-weight: 750; }
+.review ul { margin: 12px 0 0; padding-left: 22px; }
+.review li { padding: 7px 0; line-height: 1.55; }
+.review li small { display: block; color: var(--muted); font-size: 12px; }
+
+.record-panel { overflow: hidden; margin-top: 16px; }
+.record-tools { padding: 15px 18px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); }
+.record-tools select { border: 1px solid #e5e0ee; border-radius: 8px; color: var(--ink); background: white; padding: 8px 9px; font-size: 13px; }
+.record-tools label { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; color: var(--muted); font-size: 13px; }
+.record-rows { margin: 0; padding: 0; list-style: none; }
+.record-rows li { display: grid; grid-template-columns: minmax(150px, 1.2fr) minmax(170px, 1fr) auto; gap: 12px; align-items: center; padding: 14px 18px; font-size: 13px; }
+.record-rows li + li { border-top: 1px solid #f1edf5; }
+.record-rows h3 { font-size: 14px; }
+.record-rows p, .record-rows time { margin-top: 4px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.record-rows .row-metric { margin: 0; color: var(--purple-dark); font-weight: 700; font-size: 13px; }
+.empty { padding: 35px 15px; color: var(--muted); text-align: center; font-size: 14px; line-height: 1.6; }
+.empty .icon-tile { margin: 0 auto 9px; }
+.empty h3 { color: var(--ink); margin-bottom: 5px; }
+
+dialog {
+  width: min(540px, calc(100% - 27px));
+  max-height: calc(100dvh - 28px);
+  padding: 23px;
+  border: 1px solid #e5ddec;
+  border-radius: 18px;
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 22px 80px #30234138;
+}
+dialog::backdrop { background: #2721365c; }
+.dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.dialog-header h2 { font-size: 22px; }
+.dialog-copy { color: var(--muted); font-size: 14px; line-height: 1.75; }
+.dialog-copy p + p, .dialog-copy ul + p, .dialog-copy p + ul { margin-top: 10px; }
+.dialog-copy ul { padding-left: 21px; margin-bottom: 0; }
+.dialog-copy li + li { margin-top: 6px; }
+.guide-steps { margin: 0 0 12px; padding-left: 21px; }
+.guide-details { padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; margin-top: 8px; }
+.guide-details summary { color: var(--ink); cursor: pointer; font-weight: 750; }
+.guide-details p, .guide-details ul { margin-top: 7px; }
+.guide-example { padding: 6px 8px; border-radius: 7px; background: #f8f5fb; }
+.guide-limits { margin-top: 10px; font-size: 12px; }
+.dialog-actions { display: flex; justify-content: end; gap: 9px; flex-wrap: wrap; margin-top: 17px; }
+.dialog-actions .btn:first-child { margin-right: auto; }
+kbd { font: inherit; font-weight: 750; color: var(--ink); }
+
+@media (max-width: 1100px) {
+  :root { --sidebar-width: 194px; }
+  .topbar, .main { padding-inline: 29px; }
+  .hero-copy { max-width: 57%; }
+  .hero { min-height: 282px; padding: 25px 27px; }
+  .hero-art { background-size: auto 105%; background-position: right 8px center; }
+}
+@media (max-width: 830px) {
+  :root { --sidebar-width: 162px; }
+  .sidebar { padding-inline: 11px; }
+  .logo { margin-inline: 3px; }
+  .logo-name { font-size: 15px; }
+  .topbar, .main { padding-inline: 19px; }
+  .card-grid { gap: 9px; }
+  .exercise-card { padding: 12px; min-height: 172px; }
+  .card-title { font-size: 16px; }
+  .card-desc { font-size: 12px; }
+  .card-top { flex-wrap: wrap; }
+  .hero { min-height: 265px; }
+  .hero h2 { font-size: 38px; }
+}
+@media (max-width: 670px) {
+  .app-shell { display: block; }
+  .sidebar { height: auto; display: block; position: static; padding: 14px 13px 7px; border-bottom: 1px solid var(--line); border-right: 0; }
+  .sidebar-bottom { display: none; }
+  .logo { margin: 0 1px 12px; }
+  .logo-emblem { width: 35px; height: 35px; border-radius: 11px; }
+  .logo-emblem svg { width: 19px; height: 19px; }
+  .logo-name { font-size: 16px; }
+  .logo-caption { margin-top: 0; }
+  .side-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
+  .nav-button { justify-content: center; gap: 4px; min-height: 39px; padding: 7px 3px; font-size: 11px; text-align: center; }
+  .nav-button svg { width: 15px; height: 15px; }
+  .topbar { min-height: 60px; }
+  .main, .topbar { padding-inline: 13px; }
+  .hero { min-height: 250px; padding: 17px; border-radius: 19px; }
+  .hero h2 { font-size: clamp(29px, 6vw, 40px); }
+  .hero p { font-size: 12px; }
+  .hero-copy { max-width: 63%; }
+  .hero-art { width: 70%; mask-image: linear-gradient(to right, transparent, #000 37%); }
+  .dashboard-section { margin-top: 22px; }
+  .section-heading h2 { font-size: 20px; }
+  .section-heading p { font-size: 12px; }
+  .exam-feature { margin-top: 14px; padding: 13px; gap: 10px; }
+  .exam-feature .icon-tile.large { width: 44px; height: 44px; border-radius: 12px; }
+  .exam-feature p { font-size: 12px; }
+  .page-intro, .setup-panel { padding: 17px; }
+  .intro-heading { gap: 10px; }
+  .intro-heading h2 { font-size: 24px; }
+  .session-body { padding: 15px 13px; }
+  .session-toolbar { padding: 12px 13px; }
+  .session-title h2 { font-size: 16px; }
+  .session-title .icon-tile { width: 37px; height: 37px; }
+  .session-meta .time-label { padding: 6px; font-size: 12px; }
+  .exam-layout { grid-template-columns: 1fr; gap: 10px; }
+  .map-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .map-legend { display: flex; gap: 10px; }
+  .record-rows li { grid-template-columns: minmax(100px, 1fr) minmax(100px, 1fr); gap: 5px; }
+  .record-rows time { grid-column: 1 / -1; }
+}
+@media (max-width: 450px) {
+  .hero { min-height: 248px; }
+  .hero-art { background-size: auto 90%; background-position: right -54px bottom -3px; }
+  .hero-copy { max-width: 70%; }
+  .hero p { max-width: 156px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .exercise-card { min-height: auto; display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; grid-template-rows: auto auto; column-gap: 10px; padding: 13px; align-items: center; }
+  .card-top { display: contents; }
+  .card-top .icon-tile { grid-column: 1; grid-row: 1 / 3; }
+  .time-label { padding-inline: 6px; }
+  .card-top .time-label { grid-column: 3; grid-row: 1; justify-self: end; }
+  .card-title { grid-column: 2; grid-row: 1; margin: 0; }
+  .card-desc { grid-column: 2 / 4; grid-row: 2; padding-right: 15px; }
+  .card-link { grid-column: 3; grid-row: 2; justify-self: end; padding: 0; margin: 0; }
+  .card-link .link-label { display: none; }
+  .exam-feature { display: grid; grid-template-columns: auto 1fr; }
+  .exam-feature .btn { grid-column: 2; justify-self: start; min-height: 37px; font-size: 12px; }
+  .resume-card { padding-inline: 10px; }
+  .option-grid { gap: 5px; }
+  .setup-option { padding: 7px; font-size: 13px; }
+  .setup-option span { font-size: 11px; }
+  .stat-grid { padding-inline: 11px; gap: 5px; }
+  .result-info { margin-inline: 11px; }
+  .topbar .btn { font-size: 11px; }
+  .shape-button svg { width: 25px; height: 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主导航"></aside>
+    <div class="workspace">
+      <header class="topbar" id="topbar"></header>
+      <main class="main" id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="overlay" aria-labelledby="dialog-title"></dialog>
+  <noscript>请启用浏览器的 JavaScript 后再开始练习。</noscript>
+<!-- Lucide license
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+<script>
+// Lucide 1.8.0 (ISC / MIT), https://lucide.dev/
+// See LUCIDE-LICENSE.txt for copyright and license terms.
+const icons = {
+  "LayoutGrid": [
+    [
+      "rect",
+      {
+        "width": "7",
+        "height": "7",
+        "x": "3",
+        "y": "3",
+        "rx": "1"
+      }
+    ],
+    [
+      "rect",
+      {
+        "width": "7",
+        "height": "7",
+        "x": "14",
+        "y": "3",
+        "rx": "1"
+      }
+    ],
+    [
+      "rect",
+      {
+        "width": "7",
+        "height": "7",
+        "x": "14",
+        "y": "14",
+        "rx": "1"
+      }
+    ],
+    [
+      "rect",
+      {
+        "width": "7",
+        "height": "7",
+        "x": "3",
+        "y": "14",
+        "rx": "1"
+      }
+    ]
+  ],
+  "Gamepad2": [
+    [
+      "line",
+      {
+        "x1": "6",
+        "x2": "10",
+        "y1": "11",
+        "y2": "11"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "8",
+        "x2": "8",
+        "y1": "9",
+        "y2": "13"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "15",
+        "x2": "15.01",
+        "y1": "12",
+        "y2": "12"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "18",
+        "x2": "18.01",
+        "y1": "10",
+        "y2": "10"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"
+      }
+    ]
+  ],
+  "Timer": [
+    [
+      "line",
+      {
+        "x1": "10",
+        "x2": "14",
+        "y1": "2",
+        "y2": "2"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "12",
+        "x2": "15",
+        "y1": "14",
+        "y2": "11"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "14",
+        "r": "8"
+      }
+    ]
+  ],
+  "ChartNoAxesColumn": [
+    [
+      "path",
+      {
+        "d": "M5 21v-6"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 21V3"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M19 21V9"
+      }
+    ]
+  ],
+  "BookOpen": [
+    [
+      "path",
+      {
+        "d": "M12 7v14"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"
+      }
+    ]
+  ],
+  "Sparkles": [
+    [
+      "path",
+      {
+        "d": "M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M20 2v4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M22 4h-4"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "4",
+        "cy": "20",
+        "r": "2"
+      }
+    ]
+  ],
+  "Play": [
+    [
+      "path",
+      {
+        "d": "M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+      }
+    ]
+  ],
+  "ArrowRight": [
+    [
+      "path",
+      {
+        "d": "M5 12h14"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m12 5 7 7-7 7"
+      }
+    ]
+  ],
+  "Brain": [
+    [
+      "path",
+      {
+        "d": "M12 18V5"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M17.997 5.125a4 4 0 0 1 2.526 5.77"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M18 18a4 4 0 0 0 2-7.464"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M6 18a4 4 0 0 1-2-7.464"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M6.003 5.125a4 4 0 0 0-2.526 5.77"
+      }
+    ]
+  ],
+  "Hand": [
+    [
+      "path",
+      {
+        "d": "M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"
+      }
+    ]
+  ],
+  "CircleHelp": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 17h.01"
+      }
+    ]
+  ],
+  "Clock3": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 6v6h4"
+      }
+    ]
+  ],
+  "Download": [
+    [
+      "path",
+      {
+        "d": "M12 15V3"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m7 10 5 5 5-5"
+      }
+    ]
+  ],
+  "Pause": [
+    [
+      "rect",
+      {
+        "x": "14",
+        "y": "3",
+        "width": "5",
+        "height": "18",
+        "rx": "1"
+      }
+    ],
+    [
+      "rect",
+      {
+        "x": "5",
+        "y": "3",
+        "width": "5",
+        "height": "18",
+        "rx": "1"
+      }
+    ]
+  ],
+  "RotateCcw": [
+    [
+      "path",
+      {
+        "d": "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M3 3v5h5"
+      }
+    ]
+  ],
+  "X": [
+    [
+      "path",
+      {
+        "d": "M18 6 6 18"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m6 6 12 12"
+      }
+    ]
+  ],
+  "Check": [
+    [
+      "path",
+      {
+        "d": "M20 6 9 17l-5-5"
+      }
+    ]
+  ],
+  "Star": [
+    [
+      "path",
+      {
+        "d": "M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+      }
+    ]
+  ],
+  "Moon": [
+    [
+      "path",
+      {
+        "d": "M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+      }
+    ]
+  ],
+  "Triangle": [
+    [
+      "path",
+      {
+        "d": "M13.73 4a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"
+      }
+    ]
+  ],
+  "Circle": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    ]
+  ],
+  "Square": [
+    [
+      "rect",
+      {
+        "width": "18",
+        "height": "18",
+        "x": "3",
+        "y": "3",
+        "rx": "2"
+      }
+    ]
+  ],
+  "Flag": [
+    [
+      "path",
+      {
+        "d": "M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528"
+      }
+    ]
+  ],
+  "Lightbulb": [
+    [
+      "path",
+      {
+        "d": "M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M9 18h6"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M10 22h4"
+      }
+    ]
+  ],
+  "LockKeyhole": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "16",
+        "r": "1"
+      }
+    ],
+    [
+      "rect",
+      {
+        "x": "3",
+        "y": "10",
+        "width": "18",
+        "height": "12",
+        "rx": "2"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M7 10V7a5 5 0 0 1 10 0v3"
+      }
+    ]
+  ],
+  "Keyboard": [
+    [
+      "path",
+      {
+        "d": "M10 8h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 12h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M14 8h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M16 12h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M18 8h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M6 8h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M7 16h10"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M8 12h.01"
+      }
+    ],
+    [
+      "rect",
+      {
+        "width": "20",
+        "height": "16",
+        "x": "2",
+        "y": "4",
+        "rx": "2"
+      }
+    ]
+  ],
+  "Trophy": [
+    [
+      "path",
+      {
+        "d": "M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M18 9h1.5a1 1 0 0 0 0-5H18"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M4 22h16"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M6 9H4.5a1 1 0 0 1 0-5H6"
+      }
+    ]
+  ],
+  "CircleCheck": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m9 12 2 2 4-4"
+      }
+    ]
+  ],
+  "Target": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "6"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "2"
+      }
+    ]
+  ],
+  "NotebookPen": [
+    [
+      "path",
+      {
+        "d": "M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M2 6h4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M2 10h4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M2 14h4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M2 18h4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+      }
+    ]
+  ],
+  "Calculator": [
+    [
+      "rect",
+      {
+        "width": "16",
+        "height": "20",
+        "x": "4",
+        "y": "2",
+        "rx": "2"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "8",
+        "x2": "16",
+        "y1": "6",
+        "y2": "6"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "16",
+        "x2": "16",
+        "y1": "14",
+        "y2": "18"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M16 10h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 10h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M8 10h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 14h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M8 14h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 18h.01"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M8 18h.01"
+      }
+    ]
+  ],
+  "Hourglass": [
+    [
+      "path",
+      {
+        "d": "M5 22h14"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M5 2h14"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"
+      }
+    ]
+  ],
+  "Eye": [
+    [
+      "path",
+      {
+        "d": "M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "3"
+      }
+    ]
+  ],
+  "BookOpenCheck": [
+    [
+      "path",
+      {
+        "d": "M12 21V7"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m16 12 2 2 4-4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M22 6V4a1 1 0 0 0-1-1h-5a4 4 0 0 0-4 4 4 4 0 0 0-4-4H3a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6a1 1 0 0 0 1-1v-1.3"
+      }
+    ]
+  ],
+  "TriangleAlert": [
+    [
+      "path",
+      {
+        "d": "m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 9v4"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M12 17h.01"
+      }
+    ]
+  ],
+  "ArrowLeft": [
+    [
+      "path",
+      {
+        "d": "m12 19-7-7 7-7"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M19 12H5"
+      }
+    ]
+  ],
+  "ChevronLeft": [
+    [
+      "path",
+      {
+        "d": "m15 18-6-6 6-6"
+      }
+    ]
+  ],
+  "ChevronRight": [
+    [
+      "path",
+      {
+        "d": "m9 18 6-6-6-6"
+      }
+    ]
+  ],
+  "Search": [
+    [
+      "path",
+      {
+        "d": "m21 21-4.34-4.34"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "11",
+        "cy": "11",
+        "r": "8"
+      }
+    ]
+  ],
+  "Telescope": [
+    [
+      "path",
+      {
+        "d": "m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m13.56 11.747 4.332-.924"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m16 21-3.105-6.21"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m6.158 8.633 1.114 4.456"
+      }
+    ],
+    [
+      "path",
+      {
+        "d": "m8 21 3.105-6.21"
+      }
+    ],
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "13",
+        "r": "2"
+      }
+    ]
+  ],
+  "CirclePause": [
+    [
+      "circle",
+      {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "10",
+        "x2": "10",
+        "y1": "15",
+        "y2": "9"
+      }
+    ],
+    [
+      "line",
+      {
+        "x1": "14",
+        "x2": "14",
+        "y1": "15",
+        "y2": "9"
+      }
+    ]
+  ]
+};
+</script>
+<script>
+// Exercise rules and question generation, independent of the site interface.
+const exercises = {
+  search: {
+    title: '持续专注', game: '星星搜寻', icon: 'Search', tone: 'violet', time: '约 1 分钟',
+    desc: '在不同图形里找星星，练习持续观察。',
+    rules: '从第一排开始，按顺序扫一遍。看到星星就点一下，把其他图形留在原处。',
+    transfer: '换到纸上，读完或做完一排就移到下一排。家长可以轻声提示「看看刚才做到哪一排」。',
+    levels: [
+      { rounds: 4, cells: 12, targets: 3, ms: 14000 },
+      { rounds: 5, cells: 16, targets: 4, ms: 13000 },
+      { rounds: 6, cells: 20, targets: 5, ms: 12000 },
+    ],
+  },
+  memory: {
+    title: '工作记忆', game: '数字接力', icon: 'Brain', tone: 'green', time: '约 2 分钟',
+    desc: '记住一串数字，再把它们按顺序排出来。',
+    rules: '先看屏幕上的数字。数字藏起来后，再按刚才的顺序点出来。',
+    transfer: '家长先说一条短指令，请孩子用自己的话说一遍再做。熟练后，再试着按顺序完成两步。',
+    levels: [
+      { lengths: [2, 2, 3, 3, 3] },
+      { lengths: [3, 3, 4, 4, 4] },
+      { lengths: [4, 4, 5, 5, 6] },
+    ],
+  },
+  control: {
+    title: '反应控制', game: '红灯绿灯', icon: 'Hand', tone: 'orange', time: '约 1 分钟',
+    desc: '绿灯点一下，红灯等一等。',
+    rules: '看到绿灯时，点一下「反应」或按空格。看到红灯时，安静等下一盏灯。每轮只需要点一次。',
+    transfer: '在家玩「停一停」：听到「拍手」拍一下，听到「等一等」就等下一条指令。',
+    levels: [
+      { rounds: 18, stops: 6, ms: 2300 },
+      { rounds: 24, stops: 8, ms: 1950 },
+      { rounds: 30, stops: 10, ms: 1600 },
+    ],
+  },
+  exam: {
+    title: '考试节奏', game: '限时答题', icon: 'Hourglass', tone: 'yellow',
+    rules: '先做会做的题。遇到卡住的题，点「标记稍后」继续。完成后，用答题卡回到标记的题。',
+    transfer: '用一小段纸面作业再练一次。卡住时，在题号旁做个记号，做完会做的题再回来看。',
+    levels: [
+      { rounds: 8, ms: 120000 },
+      { rounds: 12, ms: 180000 },
+      { rounds: 16, ms: 300000 },
+    ],
+  },
+};
+
+const trainingTypes = ['search', 'memory', 'control'];
+const levelNames = ['入门', '进阶', '挑战'];
+const topics = {
+  math: { title: '数学口算', note: '100 以内加减法', icon: 'Calculator' },
+  reading: { title: '读题找条件', note: '读短句，挑出有用的信息', icon: 'BookOpen' },
+};
+const shapes = { Star: '星星', Circle: '圆形', Square: '方形', Triangle: '三角形', Moon: '月亮' };
+
+function shuffle(items) {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const next = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[next]] = [shuffled[next], shuffled[index]];
+  }
+  return shuffled;
+}
+
+function randomInt(minimum, maximum) {
+  return minimum + Math.floor(Math.random() * (maximum - minimum + 1));
+}
+
+function makeQuestion(stem, correct, distractors) {
+  const choices = shuffle([correct, ...distractors]);
+  return { stem, choices, correct: choices.indexOf(correct) };
+}
+
+function makeExamDemo(topic) {
+  const examples = topic === 'math' ? [
+    ['8 ＋ 5 ＝ ？', '13', '12', '14', '15'],
+    ['43 － 17 ＝ ？', '26', '24', '27', '36'],
+    ['10 ＋ 7 ＝ ？', '17', '15', '16', '18'],
+  ] : [readingBank[0], readingBank[6], readingBank[1]];
+  return examples.map(([stem, correct, ...distractors]) => makeQuestion(stem, correct, distractors));
+}
+
+function makeMathQuestions(count) {
+  const questions = [];
+  const seen = new Set();
+  while (questions.length < count) {
+    const addition = questions.length % 2 === 0;
+    const left = randomInt(12, addition ? 70 : 99);
+    const right = randomInt(5, Math.min(55, addition ? 100 - left : left - 1));
+    const answer = addition ? left + right : left - right;
+    const stem = `${left} ${addition ? '＋' : '－'} ${right} ＝ ？`;
+    if (seen.has(stem)) continue;
+    seen.add(stem);
+    const alternatives = [1, -1, 2, -2, 10, -10].map(step => answer + step);
+    const distractors = shuffle(alternatives.filter(value => value >= 0 && value <= 100)).slice(0, 3);
+    questions.push(makeQuestion(stem, String(answer), distractors.map(String)));
+  }
+  return questions;
+}
+
+const readingBank = [
+  ['一本书有 32 页，小雨已经读了 12 页。她今天 7 点起床。\n要算还剩几页没读，需要知道哪两个数？', '32 和 12', '12 和 7', '32 和 7', '只要知道 12'],
+  ['盒里原有 18 支铅笔，小乐拿出 5 支，又放进 3 支。\n「原有」说的是多少支？', '18 支', '5 支', '3 支', '20 支'],
+  ['美术课要用 4 张蓝纸和 6 张红纸，每张纸一样大。\n题目如果问一共要用几张纸，应该怎么列式？', '4 ＋ 6', '6 － 4', '4 ＋ 4', '6 ＋ 6'],
+  ['小安有 26 张贴纸，送给同学 8 张。另有 3 支彩笔。\n算剩下的贴纸时，哪条信息可以先放一边？', '有 3 支彩笔', '原有 26 张贴纸', '送出 8 张贴纸', '问剩下的贴纸'],
+  ['操场上先来了 15 人，后来又来了 9 人。\n哪句话表示人数增加了？', '后来又来了 9 人', '先来了 15 人', '操场很宽', '大家站成一排'],
+  ['书架上有故事书 28 本，画册 14 本。\n「故事书比画册多几本」问的是什么？', '两种书的数量差', '两种书的总数', '故事书的本数', '画册的本数'],
+  ['一件玩具原价 38 元，现在便宜了 6 元。\n要算现在的价格，应该怎么列式？', '38 － 6', '38 ＋ 6', '6 ＋ 6', '38 － 8'],
+  ['小方上午折了 11 只纸鹤，下午折了 13 只。\n哪一项是在问两次合起来的数量？', '今天一共折了几只？', '上午折了几只？', '下午折了几只？', '下午比上午多折几只？'],
+  ['花篮里有 17 朵黄花和 12 朵白花。桌上还有两本书。\n算两种花相差几朵，应该用哪两个数？', '17 和 12', '17 和 2', '12 和 2', '只要知道 17'],
+  ['小希带了 50 元，买本子花掉 16 元。\n「花掉」表示手里的钱发生了什么变化？', '变少了', '变多了', '保持原来一样', '变成 16 元'],
+  ['一楼有 23 个座位，二楼比一楼多 5 个座位。\n求二楼的座位数，应该怎么列式？', '23 ＋ 5', '23 － 5', '5 ＋ 5', '23 ＋ 23'],
+  ['一筐有 24 个橙子，分出去 9 个，剩下的放进袋子。\n如果问袋子里有几个，应该怎么列式？', '24 － 9', '24 ＋ 9', '24 － 4', '9 ＋ 9'],
+  ['小言在周一读了 9 页，周二读了 11 页，周三读了 12 页。\n算前两天一共读了几页，需要用到哪两天？', '周一和周二', '周二和周三', '周一和周三', '只用周三'],
+  ['小满做了 22 道题，答对了 18 道，其他的都答错了。\n算答错的题数，需要用哪两个数？', '22 和 18', '22 和 4', '只要知道 18', '18 和 4'],
+  ['教室有 31 把椅子，借给隔壁教室 6 把，后来归还了这 6 把。\n「归还」以后，椅子比刚借出时多了几把？', '6 把', '31 把', '25 把', '37 把'],
+  ['一袋里有 20 颗糖。小月先吃了 2 颗，又送给同学 5 颗。\n题目问「一共少了几颗」，该用哪两个数？', '2 和 5', '20 和 5', '20 和 2', '只要知道 20'],
+  ['门口有 14 辆自行车和 8 辆滑板车。车棚一共有 30 个车位。\n只算有多少辆车，应该怎么列式？', '14 ＋ 8', '30 － 14', '30 － 8', '14 － 8'],
+  ['小冬比小秋多做了 6 朵纸花。小秋做了 14 朵。\n要算小冬做了几朵，应该怎么列式？', '14 ＋ 6', '14 － 6', '14 ＋ 14', '6 ＋ 6'],
+];
+
+function makeItems(type, level, topic) {
+  const config = exercises[type].levels[level];
+  switch (type) {
+    case 'search': {
+      const distractors = Object.keys(shapes).filter(shape => shape !== 'Star');
+      return Array.from({ length: config.rounds }, () => shuffle([
+        ...Array(config.targets).fill('Star'),
+        ...Array.from({ length: config.cells - config.targets }, () => distractors[randomInt(0, distractors.length - 1)]),
+      ]));
+    }
+    case 'memory':
+      return config.lengths.map(length => Array.from({ length }, () => randomInt(1, 9)));
+    case 'control':
+      return shuffle([...Array(config.rounds - config.stops).fill(true), ...Array(config.stops).fill(false)]);
+    case 'exam':
+      return topic === 'reading'
+        ? shuffle(readingBank).slice(0, config.rounds).map(([stem, correct, ...distractors]) => makeQuestion(stem, correct, distractors))
+        : makeMathQuestions(config.rounds);
+  }
+}
+
+function examStats(items, answers, flags) {
+  let attempted = 0;
+  let correct = 0;
+  const review = [];
+  for (const [index, item] of items.entries()) {
+    const answer = answers[index];
+    if (answer !== undefined) attempted += 1;
+    if (answer === item.correct) {
+      correct += 1;
+    } else {
+      review.push({ ...item, index, answer });
+    }
+  }
+  return {
+    correct, attempted, total: items.length, flagged: flags.size,
+    accuracy: attempted ? Math.round((correct / attempted) * 100) : null,
+    review,
+  };
+}
+</script>
+<script>
+'use strict';
+
+const main = document.querySelector('#main');
+const sidebar = document.querySelector('#sidebar');
+const topbar = document.querySelector('#topbar');
+const overlay = document.querySelector('#overlay');
+const storageKey = 'focus-island.records.v1';
+const navItems = [
+  ['home', '训练总览', 'LayoutGrid'],
+  ['train', '认知训练', 'Gamepad2'],
+  ['exam', '考试节奏', 'Timer'],
+  ['records', '练习记录', 'ChartNoAxesColumn'],
+];
+
+let page = 'home';
+let setupType = 'search';
+let setupBack = 'train';
+let chosenLevel = 0;
+let chosenTopic = 'math';
+let filterType = 'all';
+let session = null;
+let result = null;
+let tickId = null;
+let modalClose = null;
+let leaveTo = null;
+let storageWarning = false;
+let unsaved = [];
+let records = readRecords();
+
+function esc(value) {
+  const htmlChars = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => htmlChars[character]);
+}
+
+function icon(name, size = 19) {
+  const children = icons[name].map(([tag, attributes]) => {
+    const attrs = Object.entries(attributes).map(([key, value]) => `${key}="${esc(value)}"`).join(' ');
+    return `<${tag} ${attrs}></${tag}>`;
+  }).join('');
+  return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${children}</svg>`;
+}
+
+function tile(name, size = 23) {
+  return `<span class="icon-tile${size > 26 ? ' large' : ''}">${icon(name, size)}</span>`;
+}
+
+function button(label, action, options = {}) {
+  const { name, trailing, classes = 'secondary', value, disabled, aria, autofocus } = options;
+  return `<button type="button" class="btn ${classes}" data-action="${action}"${value === undefined ? '' : ` data-value="${value}"`}${disabled ? ' disabled' : ''}${aria ? ` aria-label="${aria}"` : ''}${autofocus ? ' autofocus' : ''}>${name ? icon(name, 17) : ''}${label}${trailing ? icon(trailing, 16) : ''}</button>`;
+}
+
+function renderFrame() {
+  const exercisePage = ['setup', 'run', 'result'].includes(page) ? setupType === 'exam' ? 'exam' : 'train' : page;
+  const title = { setup: '练习准备', run: '正在练习', result: '练习完成' }[page] || navItems.find(item => item[0] === page)[1];
+  sidebar.innerHTML = `
+    <button type="button" class="logo" data-action="nav" data-value="home" aria-label="专注小岛首页">
+      <span class="logo-emblem">${icon('Sparkles', 23)}</span>
+      <span><span class="logo-name">专注小岛</span><span class="logo-caption">儿童认知练习</span></span>
+    </button>
+    <nav class="side-nav">${navItems.map(([key, label, symbol]) => `
+      <button type="button" class="nav-button" data-action="nav" data-value="${key}"${key === exercisePage ? ' aria-current="page"' : ''}>${icon(symbol, 18)}<span>${label}</span></button>`).join('')}
+    </nav>
+    <div class="sidebar-bottom"><p class="local-note">${icon('LockKeyhole', 14)}记录仅保存在当前浏览器</p></div>`;
+  topbar.innerHTML = `
+    <h1 class="page-title">${title}</h1>
+    ${button('家长指南', 'guide', { name: 'CircleHelp', classes: 'secondary small' })}`;
+}
+
+function trainingCards() {
+  return `<div class="card-grid">${trainingTypes.map(type => {
+    const item = exercises[type];
+    return `<button type="button" class="exercise-card tone-${item.tone}" data-action="setup" data-value="${type}">
+      <span class="card-top">${tile(item.icon)}<span class="time-label">${icon('Clock3', 12)}${item.time}</span></span>
+      <span class="card-title">${item.title}</span>
+      <span class="card-desc">${item.desc}</span>
+      <span class="card-link"><span class="link-label">开始练习</span>${icon('ArrowRight', 16)}</span>
+    </button>`;
+  }).join('')}</div>`;
+}
+
+function examFeature() {
+  return `<section class="exam-feature tone-yellow" aria-labelledby="exam-feature-title">
+    ${tile('Hourglass', 28)}
+    <div class="exam-feature-copy">
+      <h2 id="exam-feature-title">考试节奏</h2>
+      <p>先做会的题，卡住先标记，再回头检查。</p>
+    </div>
+    ${button('开始演练', 'nav', { value: 'exam', trailing: 'ArrowRight' })}
+  </section>`;
+}
+
+function homeView() {
+  const latest = records[0];
+  return `
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <span class="hero-kicker">${icon('Sparkles', 14)}适合 8 岁左右</span>
+        <h2 id="hero-title">每天一点点，<br>练习专注力</h2>
+        <p>用几分钟练习持续专注、工作记忆和反应控制。</p>
+        ${button('开始训练', 'setup', { classes: 'primary', value: 'search', name: 'Play', trailing: 'ArrowRight' })}
+      </div>
+    </section>
+    <section class="dashboard-section" aria-labelledby="train-heading">
+      <div class="section-heading"><h2 id="train-heading">认知训练</h2><p>选择一项开始</p></div>
+      ${trainingCards()}
+    </section>
+    ${examFeature()}
+    ${latest ? `<div class="resume-card"><span>最近练习 <strong>${recordName(latest)}</strong> · ${recordScore(latest)}</span>${button('查看记录', 'nav', { value: 'records', trailing: 'ArrowRight', classes: 'text small' })}</div>` : ''}`;
+}
+
+function trainingView() {
+  return `<div class="subpage wide">
+    <section class="panel page-intro">
+      <div class="intro-heading">${tile('Gamepad2', 28)}<div><h2>今天练什么？</h2><p>选一项，从入门开始。熟悉规则后再加一点难度。</p></div></div>
+    </section>
+    ${trainingCards()}
+    ${examFeature()}
+  </div>`;
+}
+
+function levelNote(type, config) {
+  switch (type) {
+    case 'search': return `${config.rounds} 组 · 每组 ${config.cells} 个图形`;
+    case 'memory': return `${config.lengths.length} 组 · 最多 ${config.lengths.at(-1)} 位数字`;
+    case 'control': return `${config.rounds} 盏灯 · 每盏 ${config.ms / 1000} 秒`;
+    case 'exam': return `${config.rounds} 道题`;
+  }
+}
+
+function setupView(type) {
+  const exercise = exercises[type];
+  const isExam = type === 'exam';
+  const levels = exercise.levels.map((config, index) => `
+    <button type="button" class="setup-option" data-action="level" data-value="${index}" aria-pressed="${index === chosenLevel}">
+      <strong>${isExam ? `${config.ms / 60000} 分钟` : levelNames[index]}</strong><span>${levelNote(type, config)}</span>
+    </button>`).join('');
+  return `<div class="subpage">
+    ${isExam ? '' : `<div class="back-link">${button('返回', 'nav', { value: setupBack, name: 'ArrowLeft', classes: 'text small' })}</div>`}
+    <section class="panel page-intro tone-${exercise.tone}">
+      <div class="intro-heading">${tile(exercise.icon, 28)}<div><h2>${isExam ? '考试节奏演练' : exercise.game}</h2><p>${isExam ? '练习限时内的答题安排' : exercise.title}</p></div></div>
+      <p class="intro-copy">${exercise.rules}</p>
+    </section>
+    <section class="panel setup-panel">
+      ${isExam ? `<div class="setup-group"><h3 id="topic-label">选题型</h3><div class="option-grid two" role="group" aria-labelledby="topic-label">${Object.entries(topics).map(([key, topic]) => `
+        <button type="button" class="setup-option" data-action="topic" data-value="${key}" aria-pressed="${chosenTopic === key}"><strong>${topic.title}</strong><span>${topic.note}</span></button>
+      `).join('')}</div></div>` : ''}
+      <div class="setup-group"><h3 id="level-label">${isExam ? '选时长' : '选难度'}</h3><div class="option-grid" role="group" aria-labelledby="level-label">${levels}</div></div>
+      <div class="setup-actions">
+        ${button(isExam ? '开始演练' : '准备好了，开始', 'start', { name: 'Play', classes: 'primary' })}
+        ${isExam ? button('先看不计时示范', 'exam-demo', { name: 'Eye' }) : ''}
+        <p>${isExam ? '开始后会倒计时，可以暂停。' : '做一轮就可以休息。'}</p>
+      </div>
+    </section>
+    <p class="transfer-note">${icon('Lightbulb', 17)}<span><strong>在家接着练</strong> ${exercise.transfer}</span></p>
+  </div>`;
+}
+
+function timeString(ms) {
+  const seconds = Math.max(0, Math.ceil(ms / 1000));
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+}
+
+function progressMarkup(label) {
+  const remaining = remainingTime();
+  return `<progress class="progress-track" id="session-progress" value="${remaining}" max="${session.phaseDuration}" aria-label="${label}"></progress>`;
+}
+
+function playerFrame(body, subtitle, { time = false, center = true } = {}) {
+  const exercise = exercises[session.type];
+  return `<div class="subpage${session.type === 'exam' ? ' wide' : ''}">
+    <section class="panel session-shell tone-${exercise.tone}">
+      <div class="session-toolbar">
+        <div class="session-title">${tile(exercise.icon, 21)}<div><h2>${exercise.game}</h2><small>${subtitle}</small></div></div>
+        <div class="session-meta">
+          ${time ? `<span class="time-label">${icon('Clock3', 15)}<span id="time-left" aria-label="剩余时间">${timeString(remainingTime())}</span></span>` : ''}
+          ${button('暂停', 'pause', { classes: 'secondary small', name: 'Pause' })}
+        </div>
+      </div>
+      <div class="session-body${center ? ' center' : ''}">${body}</div>
+    </section>
+  </div>`;
+}
+
+function searchView() {
+  const items = session.items[session.index];
+  const waiting = session.phase === 'search-next';
+  return playerFrame(`
+    <h3>找出所有星星</h3>
+    <p class="session-instruction">从第一排开始，一排一排找。</p>
+    ${progressMarkup('本组剩余时间')}
+    <div class="shape-grid${items.length === 20 ? ' five' : ''}">${items.map((shape, index) => {
+      const pressed = session.tapped.has(index);
+      return `<button type="button" class="shape-button${pressed ? shape === 'Star' ? ' is-hit' : ' is-miss' : ''}" data-action="shape" data-value="${index}" data-shape="${shape}" aria-label="第 ${index + 1} 格：${shapes[shape]}${pressed ? '（已选）' : ''}"${pressed || waiting ? ' disabled' : ''}>${icon(pressed && shape === 'Star' ? 'Check' : shape, 30)}</button>`;
+    }).join('')}</div>
+    <div class="session-foot" role="status">${waiting ? '这一组完成，准备下一组。' : `这一组找到 ${session.boardHits} / ${session.config.targets} 颗星星`}</div>`,
+  `第 ${session.index + 1} / ${session.items.length} 组 · ${levelNames[session.level]}`, { time: !waiting });
+}
+
+function memoryView() {
+  const goal = session.items[session.index];
+  const show = session.phase === 'memorize';
+  const feedback = session.phase === 'memory-feedback';
+  const digits = show ? goal : Array.from({ length: goal.length }, (_, index) => session.recalled[index] ?? '·');
+  let controls = '';
+  if (show) {
+    controls = progressMarkup('观察数字的剩余时间');
+  } else if (feedback) {
+    controls = `<p class="feedback" role="status">${session.lastMemoryCorrect ? '顺序全记对了！' : `刚才的顺序是 ${goal.join('、')}。`}</p>
+    <div class="session-foot">${button(session.index + 1 === session.items.length ? '查看结果' : '下一组', 'memory-next', { classes: 'primary', trailing: 'ArrowRight' })}</div>`;
+  } else {
+    controls = `<div class="keypad">${Array.from({ length: 9 }, (_, index) => button(index + 1, 'digit', { value: index + 1, disabled: session.recalled.length === goal.length })).join('')}</div>
+    <div class="session-foot">
+      ${button('删一位', 'erase-digit', { disabled: !session.recalled.length })}
+      ${button('确认顺序', 'check-digits', { classes: 'primary', disabled: session.recalled.length !== goal.length })}
+    </div>`;
+  }
+  return playerFrame(`
+    <h3>${show ? '记住这些数字' : feedback ? '这一组完成' : '按顺序点出数字'}</h3>
+    <p class="session-instruction">${show ? '从左往右看，一会儿数字会藏起来。' : feedback ? '准备好后再继续。' : '点下面的数字，也可以用键盘 1–9。'}</p>
+    <div class="digits" aria-label="${show ? '要记住的数字' : '已输入的数字'}">${digits.map(digit => `<span class="digit${digit === '·' ? ' blank' : ''}">${digit}</span>`).join('')}</div>
+    ${controls}`, `第 ${session.index + 1} / ${session.items.length} 组 · ${levelNames[session.level]}`);
+}
+
+function controlView() {
+  const between = session.phase === 'control-next';
+  const go = session.items[session.index];
+  const status = between ? '看下一盏' : go ? '绿灯 · 点一下' : '红灯 · 等一等';
+  return playerFrame(`
+    <h3>绿灯点一下，红灯等一等</h3>
+    <p class="session-instruction">点「反应」或按空格。</p>
+    ${progressMarkup('当前提示的剩余时间')}
+    <div class="control-stimulus ${between ? 'blank' : go ? 'go' : 'stop'}" role="status">${icon(between ? 'Circle' : go ? 'Play' : 'Hand', 45)}${status}</div>
+    ${button(session.responded ? '已收到' : '反应', 'respond', { classes: 'primary', name: 'Hand', disabled: between || session.responded })}
+  `, `第 ${session.index + 1} / ${session.items.length} 盏 · ${levelNames[session.level]}`);
+}
+
+function examView() {
+  const index = session.index;
+  const item = session.items[index];
+  const answered = session.answers[index];
+  const count = session.items.length;
+  const flag = session.flags.has(index);
+  let hint = '';
+  if (session.demo) {
+    if (session.demoReturned) {
+      hint = '回到标记题了。可以再试一次、取消标记，然后交卷。';
+    } else if (session.flags.size) {
+      hint = flag ? '先用答题卡换到另一题，做完再点小旗回来。' : '先看看现在这道题，做完以后，点击答题卡里带小旗的题号。';
+    } else if (answered !== undefined && index < count - 1) {
+      hint = '选好了。点「下一题」，看看有没有想留到最后的题。';
+    } else if (Object.keys(session.answers).length) {
+      hint = '挑一题留到最后，点「标记稍后」继续。';
+    } else {
+      hint = '挑一道会做的题，先选答案。你也可以用答题卡换题。';
+    }
+  }
+  return playerFrame(`
+    ${hint ? `<p class="demo-hint" role="status">${icon('Lightbulb', 17)}<span>${hint}</span></p>` : ''}
+    <div class="exam-layout">
+      <section aria-labelledby="question-heading">
+        <p class="session-instruction" id="question-heading">第 ${index + 1} / ${count} 题${flag ? ' · 已标记' : ''}</p>
+        <p class="exam-question${session.topic === 'math' ? ' math' : ''}">${esc(item.stem)}</p>
+        <div class="answer-grid" role="group" aria-label="选答案">${item.choices.map((answer, choice) => `
+          <button type="button" class="btn secondary answer" data-action="answer" data-value="${choice}" aria-pressed="${answered === choice}"><span class="choice-key">${choice + 1}</span>${esc(answer)}</button>
+        `).join('')}</div>
+        <div class="exam-nav">
+          ${button('上一题', 'question', { name: 'ChevronLeft', value: index - 1, disabled: index === 0, classes: 'secondary small' })}
+          ${button(flag ? '取消标记' : '标记稍后', 'flag', { name: 'Flag', classes: 'subtle small' })}
+          ${index < count - 1 ? button('下一题', 'question', { trailing: 'ChevronRight', value: index + 1, classes: 'primary small' }) : ''}
+        </div>
+      </section>
+      <aside class="question-map" aria-label="答题卡">
+        <h3>答题卡 <small>· ${Object.keys(session.answers).length} / ${count}</small></h3>
+        <div class="map-grid">${session.items.map((_, number) => {
+          const marked = session.flags.has(number);
+          const done = session.answers[number] !== undefined;
+          const status = marked ? '已标记' : done ? '已答' : '未答';
+          return `<button type="button" class="map-cell${marked ? ' flagged' : done ? ' done' : ''}" data-action="question" data-value="${number}" aria-label="第 ${number + 1} 题，${status}"${number === index ? ' aria-current="step"' : ''}>${number + 1}${marked ? icon('Flag', 9) : done ? icon('Check', 9) : ''}</button>`;
+        }).join('')}</div>
+        <div class="map-legend"><span>${icon('Check', 13)}已答</span><span>${icon('Flag', 13)}已标记</span></div>
+        ${button('交卷', 'submit-exam', { classes: 'primary small', name: 'Check' })}
+      </aside>
+    </div>`, `${topics[session.topic].title} · ${session.demo ? '不计时示范' : `${session.config.ms / 60000} 分钟`}`, { time: !session.demo, center: false });
+}
+
+function liveView() {
+  if (session.phase === 'ready') {
+    return playerFrame(`
+      <div class="control-stimulus"><span>${icon('Sparkles', 34)}</span>准备开始</div>
+      ${progressMarkup('开始前的剩余时间')}
+    `, exercises[session.type].title);
+  }
+  switch (session.type) {
+    case 'search': return searchView();
+    case 'memory': return memoryView();
+    case 'control': return controlView();
+    case 'exam': return examView();
+  }
+}
+
+function recordName(record) {
+  return record.type === 'exam' ? `考试节奏 · ${topics[record.topic].title}` : exercises[record.type].game;
+}
+
+function recordSettings(record) {
+  return record.type === 'exam' ? `${exercises.exam.levels[record.level].ms / 60000} 分钟` : levelNames[record.level];
+}
+
+function recordScore(record) {
+  const labels = { search: '找到星星', memory: '顺序全对', control: '反应正确', exam: '限时答对' };
+  return `${labels[record.type]} ${record.score} / ${record.total}`;
+}
+
+function resultView() {
+  const { record, previous, review, reason, demo } = result;
+  const stats = {
+    search: [[`${record.score} / ${record.total}`, '找到星星'], [record.mistakes, '误点次数'], [timeString(record.duration), '用时']],
+    memory: [[`${record.score} / ${record.total}`, '顺序全对'], [record.maxLength || '—', '记对的最长数字串'], [timeString(record.duration), '用时']],
+    control: [[`${record.score} / ${record.total}`, '反应正确'], [record.missed, '绿灯漏点'], [record.mistakes, '红灯误点']],
+    exam: [[`${record.score} / ${record.total}`, demo ? '答对题数' : '限时答对'], [`${record.attempted} / ${record.total}`, '已答题数'], [record.accuracy === null ? '—' : `${record.accuracy}%`, '已答题正确率']],
+  }[record.type];
+  return `<div class="subpage"><section class="panel">
+    <div class="result-head tone-${exercises[record.type].tone}">${tile('Trophy', 28)}<h2>${demo ? '示范完成' : reason === 'time' ? '时间到，已交卷' : '完成一轮练习'}</h2><p>${recordName(record)} · ${demo ? '不计时示范' : recordSettings(record)}</p></div>
+    <div class="stat-grid">${stats.map(([amount, label]) => `<div class="stat-tile"><strong>${amount}</strong><span>${label}</span></div>`).join('')}</div>
+    ${demo ? '<p class="result-info">练习记录从计时演练开始保存。下一轮可以从 2 分钟开始。</p>' : record.type === 'exam' ? `<p class="result-info">用时 ${timeString(record.duration)} · 未答 ${record.total - record.attempted} 题 · 交卷时仍有 ${record.flagged} 个标记</p>` : ''}
+    ${record.type === 'search' ? `<p class="result-info">前半段找到 ${record.firstHits} / ${record.firstTotal} 颗，后半段找到 ${record.lastHits} / ${record.lastTotal} 颗。</p>` : ''}
+    ${previous ? `<p class="result-info">上次同一设置 · ${recordScore(previous)}</p>` : ''}
+    ${storageWarning ? '<p class="result-info warning">当前浏览器无法写入记录。请前往「练习记录」导出 CSV。</p>' : ''}
+    <div class="result-actions">
+      ${demo ? button('进入计时设置', 'replay', { classes: 'primary', trailing: 'ArrowRight' }) :
+        button('查看记录', 'nav', { value: 'records', name: 'ChartNoAxesColumn' }) +
+        button('再练一轮', 'replay', { classes: 'primary', name: 'RotateCcw' })}
+    </div>
+    ${review.length ? `<details class="review"><summary>复盘未答和答错的题（${review.length}）</summary><ul>${review.map(item => `
+      <li>第 ${item.index + 1} 题 · ${esc(item.stem)}<small>${item.answer === undefined ? '未答' : `你的答案：${esc(item.choices[item.answer])}`} · 正确答案：${esc(item.choices[item.correct])}</small></li>`).join('')}</ul></details>` : ''}
+  </section></div>`;
+}
+
+const dateFormat = new Intl.DateTimeFormat('zh-CN', { month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
+
+function recordsView() {
+  const visibleRecords = filterType === 'all' ? records : records.filter(record => record.type === filterType);
+  return `<div class="subpage">
+    <div class="record-title"><div><h2>我的练习记录</h2><p>已完成 ${records.length} 轮。比较时，尽量看同一项目和同一设置。</p></div>
+      ${button('导出 CSV', 'export', { name: 'Download', disabled: !records.length })}</div>
+    ${storageWarning ? '<p class="result-info warning">当前浏览器无法保存到本机，请在关闭页面前导出记录。</p>' : ''}
+    <section class="panel record-panel">
+      <div class="record-tools"><label>筛选项目<select id="record-filter">
+        <option value="all">全部项目</option>
+        ${Object.entries(exercises).map(([key, exercise]) => `<option value="${key}"${key === filterType ? ' selected' : ''}>${exercise.title}</option>`).join('')}
+      </select></label>${records.length ? button('清空本机记录', 'clear-records', { classes: 'text small' }) : ''}</div>
+      ${visibleRecords.length ? `<ul class="record-rows">${visibleRecords.map(record => `<li>
+        <div><h3>${recordName(record)}</h3><p>${recordSettings(record)} · 用时 ${timeString(record.duration)}</p></div>
+        <p class="row-metric">${recordScore(record)}${record.type === 'exam' ? ` · 已答 ${record.attempted}` : ''}</p>
+        <time datetime="${new Date(record.date).toISOString()}">${dateFormat.format(new Date(record.date))}</time>
+      </li>`).join('')}</ul>` : `<div class="empty">${tile('NotebookPen')}<h3>${records.length ? '这个项目还没有记录' : '还没有练习记录'}</h3><p>完成一轮后，结果会出现在这里。</p></div>`}
+    </section>
+  </div>`;
+}
+
+function renderMain(preserveFocus = false) {
+  const previous = document.activeElement;
+  const focusKey = preserveFocus && main.contains(previous) && previous.dataset.action
+    ? [previous.dataset.action, previous.dataset.value] : null;
+  switch (page) {
+    case 'home': main.innerHTML = homeView(); break;
+    case 'train': main.innerHTML = trainingView(); break;
+    case 'exam': main.innerHTML = setupView('exam'); break;
+    case 'setup': main.innerHTML = setupView(setupType); break;
+    case 'run': main.innerHTML = liveView(); break;
+    case 'result': main.innerHTML = resultView(); break;
+    case 'records': main.innerHTML = recordsView(); break;
+  }
+  if (focusKey) {
+    const destination = [...main.querySelectorAll('[data-action]:not(:disabled)')].find(element => (
+      element.dataset.action === focusKey[0] && element.dataset.value === focusKey[1]
+    ));
+    destination?.focus({ preventScroll: true });
+  }
+}
+
+function showPage(destination) {
+  page = destination;
+  if (page === 'exam') setupType = 'exam';
+  if (page === 'records' || page === 'home') mergeRecords();
+  renderFrame();
+  renderMain();
+  main.focus({ preventScroll: true });
+  window.scrollTo({ top: 0 });
+}
+
+function readRecords() {
+  try {
+    const data = JSON.parse(localStorage.getItem(storageKey) || '[]');
+    if (!Array.isArray(data)) return [];
+    return data.filter(record => {
+      if (!record || !Object.hasOwn(exercises, record.type) || typeof record.id !== 'string') return false;
+      if (!Number.isInteger(record.level) || !exercises[record.type].levels[record.level]) return false;
+      if (record.type === 'exam' && !Object.hasOwn(topics, record.topic)) return false;
+      return Number.isFinite(record.date) && Number.isFinite(new Date(record.date).getTime())
+        && [record.score, record.total, record.duration].every(value => Number.isFinite(value) && value >= 0)
+        && (record.type !== 'exam' || Number.isFinite(record.attempted));
+    });
+  } catch {
+    storageWarning = true;
+    return [];
+  }
+}
+
+function mergeRecords() {
+  const combined = [...readRecords(), ...unsaved];
+  records = Array.from(new Map(combined.map(record => [record.id, record])).values());
+  records.sort((a, b) => b.date - a.date);
+}
+
+function saveRecord(record) {
+  unsaved.push(record);
+  mergeRecords();
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(records));
+    unsaved = [];
+    storageWarning = false;
+  } catch {
+    storageWarning = true;
+  }
+}
+
+function exportRecords() {
+  if (!records.length) return;
+  const columns = ['时间', '项目', '设置', '用时（秒）', '正确数量', '总数', '误点次数', '漏点次数', '最长正确数字串',
+    '前半段找到', '前半段目标', '后半段找到', '后半段目标', '已答题数', '已答题正确率', '交卷标记数'];
+  const rows = records.map(record => {
+    const isExam = record.type === 'exam';
+    return [
+      new Date(record.date).toLocaleString('zh-CN', { hour12: false }),
+      recordName(record), recordSettings(record), Math.round(record.duration / 1000),
+      record.score, record.total,
+      record.type === 'search' || record.type === 'control' ? record.mistakes : '',
+      record.type === 'control' ? record.missed : '',
+      record.type === 'memory' ? record.maxLength : '',
+      record.firstHits ?? '', record.firstTotal ?? '', record.lastHits ?? '', record.lastTotal ?? '',
+      isExam ? record.attempted : '', isExam && record.accuracy !== null ? `${record.accuracy}%` : '', isExam ? record.flagged : '',
+    ];
+  });
+  const csv = [columns, ...rows].map(row => row.map(value => `"${String(value).replaceAll('"', '""')}"`).join(',')).join('\r\n');
+  const url = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = '专注小岛-练习记录.csv';
+  link.click();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function showDialog(title, body, footer, onClose = null) {
+  if (overlay.open) return;
+  modalClose = onClose;
+  overlay.innerHTML = `<div class="dialog-header"><h2 id="dialog-title">${title}</h2>
+    ${button('', 'close-dialog', { name: 'X', classes: 'text icon', aria: '关闭' })}</div>
+    <div class="dialog-copy">${body}</div><div class="dialog-actions">${footer}</div>`;
+  overlay.showModal();
+}
+
+function dismissDialog(resume = true) {
+  const onClose = modalClose;
+  modalClose = null;
+  if (overlay.open) overlay.close();
+  if (resume) onClose?.();
+}
+
+overlay.addEventListener('cancel', event => {
+  event.preventDefault();
+  dismissDialog();
+});
+
+function openGuide() {
+  freezeSession();
+  const offlineLink = document.documentElement.dataset.portable
+    ? ''
+    : `<a class="btn secondary" href="./focus-island-offline.html" download="专注小岛.html">${icon('Download', 17)}下载离线版</a>`;
+  showDialog('家长指南', `
+    <ol class="guide-steps">
+      <li><strong>先示范，再自己做。</strong>准备一小段作业，一次给一条简短指令，例如「先做这三道题」。请孩子说说要做什么，再让她开始。</li>
+      <li><strong>只提醒下一步。</strong>做到一半停下来时，可以说「看看刚才做到哪一步」。完成后马上说清楚她做对了什么，例如「你把卡住的题标了出来，后来又回来看了」。需要时，做完一小段就起来活动一下。</li>
+      <li><strong>把策略用到试卷上。</strong>先用不计时示范学会「先做会的、卡住标记、最后回看」。再选同类纸笔题，记录用时、独立答对几道、需要提醒几次，以及有没有主动回看。</li>
+    </ol>
+    <details class="guide-details">
+      <summary>纸笔练习和记录示例</summary>
+      <p>从旧试卷挑 3 道已经学过的同类题，让孩子独立做一遍。下一次换 3 道难度相近的题，沿用同样的提示方式。</p>
+      <p class="guide-example">日期＿＿　题型＿＿　用时＿＿<br>独立答对＿＿ / 3　提醒＿＿次　主动回看＿＿</p>
+    </details>
+    <details class="guide-details">
+      <summary>公开参考资料</summary>
+      <ul>
+        <li>把任务拆成小步、减少干扰、及时反馈。<br><a href="https://www.gosh.nhs.uk/conditions-and-treatments/general-medical-conditions/attention-deficit-hyperactivity-disorder-adhd/" target="_blank" rel="noopener noreferrer">英国大奥蒙德街儿童医院</a></li>
+        <li>一次给一条简短、清晰的指令。<br><a href="https://www.nhs.uk/conditions/adhd-children-teenagers/" target="_blank" rel="noopener noreferrer">英国 NHS 家庭建议</a></li>
+        <li>确认孩子理解任务、安排短休息、练习时间安排。<br><a href="https://www.cdc.gov/adhd/treatment/classroom.html" target="_blank" rel="noopener noreferrer">美国 CDC 课堂支持</a></li>
+        <li>用规则游戏练习记忆和注意，逐步增加难度。<br><a href="https://developingchild.harvard.edu/wp-content/uploads/2024/10/Executive-Function-Activities-for-7-to-12-year-olds.pdf" target="_blank" rel="noopener noreferrer">哈佛大学儿童发展中心 7–12 岁活动手册</a></li>
+      </ul>
+    </details>
+    <p class="guide-limits">这些是根据公开资料改编的家庭练习。医院的 CCRT 项目与训练安排由就诊医生说明。本站记录保存在当前浏览器，可导出 CSV。</p>
+  `, `${offlineLink}${button('知道了', 'close-dialog', { classes: 'primary', autofocus: true })}`, resumeSession);
+}
+
+function openPause(destination = null, hidden = false) {
+  if (!session || overlay.open) return;
+  leaveTo = destination;
+  freezeSession();
+  showDialog(destination ? '离开本轮练习？' : '练习暂停了',
+    `<p>${destination ? '离开后，本轮进度会结束。完成的练习才会存入记录。' : hidden ? '页面切到后台时已暂停。准备好就继续。' : '可以休息一下，准备好再继续。'}</p>`,
+    button(destination ? '离开本轮' : '退出本轮', 'quit') + button('继续练习', 'close-dialog', { classes: 'primary', autofocus: true }),
+    resumeSession);
+}
+
+function stopClock() {
+  window.clearTimeout(tickId);
+  tickId = null;
+}
+
+function remainingTime() {
+  if (!session) return 0;
+  return Math.min(session.phaseDuration ?? 0, Math.max(0, session.deadline === null ? session.remaining ?? 0 : session.deadline - performance.now()));
+}
+
+function elapsedTime() {
+  return session.activeMs + (session.activeFrom === null ? 0 : performance.now() - session.activeFrom);
+}
+
+function freezeSession() {
+  if (!session || session.paused) return;
+  session.remaining = remainingTime();
+  session.deadline = null;
+  session.activeMs = elapsedTime();
+  session.activeFrom = null;
+  session.paused = true;
+  stopClock();
+}
+
+function resumeSession() {
+  if (!session || !session.paused) return;
+  session.paused = false;
+  if (session.phaseDuration !== null) session.deadline = performance.now() + session.remaining;
+  if (session.phase !== 'ready') session.activeFrom = performance.now();
+  updateClock();
+}
+
+function updateClock() {
+  stopClock();
+  if (!session || session.paused || session.deadline === null) return;
+  const remaining = remainingTime();
+  const time = document.querySelector('#time-left');
+  const progress = document.querySelector('#session-progress');
+  if (time && time.textContent !== timeString(remaining)) time.textContent = timeString(remaining);
+  if (progress) progress.value = remaining;
+  if (remaining <= 0) {
+    advancePhase();
+  } else {
+    tickId = window.setTimeout(updateClock, Math.min(100, remaining));
+  }
+}
+
+function setPhase(phase, ms = null) {
+  session.phase = phase;
+  session.phaseDuration = ms;
+  session.remaining = ms;
+  session.deadline = ms === null ? null : performance.now() + ms;
+  renderMain(true);
+  updateClock();
+}
+
+function startSession(demo = false) {
+  const type = setupType;
+  const level = chosenLevel;
+  session = {
+    type, level, topic: chosenTopic, config: exercises[type].levels[level],
+    items: demo ? makeExamDemo(chosenTopic) : makeItems(type, level, chosenTopic), index: 0,
+    demo, demoReturned: false,
+    score: 0, mistakes: 0, missed: 0, maxLength: 0, boardResults: [],
+    answers: Object.create(null), flags: new Set(),
+    paused: false, activeFrom: null, activeMs: 0,
+    phase: 'ready', phaseDuration: 1250, deadline: performance.now() + 1250,
+  };
+  showPage('run');
+  if (demo) advancePhase();
+  else updateClock();
+}
+
+function startItem() {
+  const { type, items, index, config } = session;
+  switch (type) {
+    case 'search':
+      session.tapped = new Set();
+      session.boardHits = 0;
+      setPhase('search', config.ms);
+      break;
+    case 'memory':
+      session.recalled = [];
+      setPhase('memorize', 1100 * items[index].length + 1000);
+      break;
+    case 'control':
+      session.responded = false;
+      setPhase('control', config.ms);
+      break;
+    case 'exam':
+      setPhase('exam', session.demo ? null : config.ms);
+      break;
+  }
+}
+
+function nextItem() {
+  if (session.index + 1 === session.items.length) {
+    finishSession();
+  } else {
+    session.index += 1;
+    startItem();
+  }
+}
+
+function advancePhase() {
+  switch (session.phase) {
+    case 'ready':
+      session.activeFrom = performance.now();
+      startItem();
+      break;
+    case 'search':
+      session.boardResults.push(session.boardHits);
+      setPhase('search-next', 550);
+      break;
+    case 'search-next':
+    case 'control-next':
+      nextItem();
+      break;
+    case 'memorize':
+      setPhase('recall');
+      break;
+    case 'control': {
+      const go = session.items[session.index];
+      if (go === session.responded) session.score += 1;
+      if (go && !session.responded) session.missed += 1;
+      if (!go && session.responded) session.mistakes += 1;
+      setPhase('control-next', 280);
+      break;
+    }
+    case 'exam':
+      finishSession('time');
+      break;
+  }
+}
+
+function activePhase(phase) {
+  if (!session || session.paused || session.phase !== phase) return false;
+  if (session.deadline !== null && remainingTime() <= 0) {
+    updateClock();
+    return false;
+  }
+  return true;
+}
+
+function selectShape(index) {
+  if (!activePhase('search') || session.tapped.has(index)) return;
+  session.tapped.add(index);
+  if (session.items[session.index][index] === 'Star') {
+    session.boardHits += 1;
+    session.score += 1;
+  } else {
+    session.mistakes += 1;
+  }
+  if (session.boardHits === session.config.targets) {
+    advancePhase();
+  } else {
+    renderMain(true);
+  }
+}
+
+function changeDigits(digit) {
+  if (!activePhase('recall')) return;
+  if (digit === null) {
+    session.recalled.pop();
+  } else if (session.recalled.length < session.items[session.index].length) {
+    session.recalled.push(digit);
+  }
+  renderMain(true);
+}
+
+function checkDigits() {
+  if (!activePhase('recall')) return;
+  const goal = session.items[session.index];
+  if (session.recalled.length !== goal.length) return;
+  const correct = goal.every((digit, index) => digit === session.recalled[index]);
+  if (correct) {
+    session.score += 1;
+    session.maxLength = Math.max(session.maxLength, goal.length);
+  }
+  session.lastMemoryCorrect = correct;
+  setPhase('memory-feedback');
+  main.querySelector('[data-action="memory-next"]').focus({ preventScroll: true });
+}
+
+function pressResponse() {
+  if (!activePhase('control') || session.responded) return;
+  session.responded = true;
+  renderMain(true);
+}
+
+function answerQuestion(choice) {
+  if (!activePhase('exam')) return;
+  session.answers[session.index] = choice;
+  renderMain(true);
+}
+
+function flagQuestion() {
+  if (!activePhase('exam')) return;
+  const { index, flags, items } = session;
+  if (flags.has(index)) {
+    flags.delete(index);
+  } else {
+    flags.add(index);
+    if (index < items.length - 1) session.index += 1;
+  }
+  renderMain(true);
+}
+
+function submitExam() {
+  if (!activePhase('exam')) return;
+  const blank = session.items.length - Object.keys(session.answers).length;
+  if (!blank) {
+    finishSession();
+    return;
+  }
+  freezeSession();
+  showDialog('现在交卷吗？', `<p>还有 ${blank} 道题没答。可以返回继续作答，也可以现在交卷。</p>`,
+    button('继续答题', 'close-dialog', { autofocus: true }) + button('确认交卷', 'confirm-submit', { classes: 'primary' }),
+    resumeSession);
+}
+
+function finishSession(reason = 'finished') {
+  stopClock();
+  const { type, level, topic, score, items, config, demo } = session;
+  const record = {
+    id: globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random()}`,
+    date: Date.now(), type, level, topic,
+    duration: Math.round(reason === 'time' ? config.ms : Math.min(elapsedTime(), type === 'exam' ? config.ms : Infinity)),
+    score, total: items.length,
+  };
+  let review = [];
+  if (type === 'exam') {
+    const stats = examStats(items, session.answers, session.flags);
+    Object.assign(record, { score: stats.correct, attempted: stats.attempted, accuracy: stats.accuracy, flagged: stats.flagged });
+    review = stats.review;
+  }
+  if (type === 'search') {
+    const half = Math.floor(items.length / 2);
+    const hits = group => group.reduce((sum, count) => sum + count, 0);
+    Object.assign(record, {
+      total: items.length * config.targets,
+      mistakes: session.mistakes,
+      firstHits: hits(session.boardResults.slice(0, half)),
+      lastHits: hits(session.boardResults.slice(-half)),
+      firstTotal: half * config.targets,
+      lastTotal: half * config.targets,
+    });
+  }
+  if (type === 'memory') record.maxLength = session.maxLength;
+  if (type === 'control') Object.assign(record, { missed: session.missed, mistakes: session.mistakes });
+
+  let previous;
+  if (!demo) {
+    mergeRecords();
+    previous = records.find(item => item.type === type && item.level === level && (type !== 'exam' || item.topic === topic));
+    saveRecord(record);
+  }
+  result = { record, previous, review, reason, demo };
+  session = null;
+  showPage('result');
+}
+
+function navigate(destination) {
+  if (session) {
+    openPause(destination);
+    return;
+  }
+  if (destination === 'exam' && page !== 'exam') chosenLevel = 0;
+  showPage(destination);
+}
+
+function openSetup(type) {
+  setupBack = page === 'home' ? 'home' : 'train';
+  setupType = type;
+  chosenLevel = 0;
+  showPage('setup');
+}
+
+function replay() {
+  setupType = result.record.type;
+  chosenLevel = result.record.level;
+  chosenTopic = result.record.topic;
+  showPage(setupType === 'exam' ? 'exam' : 'setup');
+}
+
+function clearRecordsDialog() {
+  showDialog('清空本机记录？',
+    '<p>这会删除当前浏览器里的全部练习记录。需要保留一份的话，可以先导出 CSV。</p>',
+    button('取消', 'close-dialog', { autofocus: true }) + button('清空记录', 'confirm-clear', { classes: 'primary' }));
+}
+
+function clearRecords() {
+  dismissDialog(false);
+  unsaved = [];
+  try {
+    localStorage.removeItem(storageKey);
+    records = [];
+    storageWarning = false;
+  } catch {
+    storageWarning = true;
+  }
+  showPage('records');
+}
+
+document.addEventListener('click', event => {
+  const trigger = event.target.closest('[data-action]');
+  if (!trigger || trigger.disabled) return;
+  const { action, value } = trigger.dataset;
+  switch (action) {
+    case 'nav': navigate(value); break;
+    case 'setup': openSetup(value); break;
+    case 'level': chosenLevel = Number(value); renderMain(true); break;
+    case 'topic': chosenTopic = value; renderMain(true); break;
+    case 'start': startSession(); break;
+    case 'exam-demo': startSession(true); break;
+    case 'guide': openGuide(); break;
+    case 'pause': openPause(); break;
+    case 'close-dialog': dismissDialog(); break;
+    case 'quit': {
+      const type = session.type;
+      dismissDialog(false);
+      stopClock();
+      session = null;
+      if (leaveTo && leaveTo === 'exam') chosenLevel = 0;
+      showPage(leaveTo || (type === 'exam' ? 'exam' : 'setup'));
+      break;
+    }
+    case 'shape': selectShape(Number(value)); break;
+    case 'digit': changeDigits(Number(value)); break;
+    case 'erase-digit': changeDigits(null); break;
+    case 'check-digits': checkDigits(); break;
+    case 'memory-next': if (activePhase('memory-feedback')) nextItem(); break;
+    case 'respond': pressResponse(); break;
+    case 'answer': answerQuestion(Number(value)); break;
+    case 'flag': flagQuestion(); break;
+    case 'question':
+      if (activePhase('exam')) {
+        session.index = Number(value);
+        if (session.demo && trigger.classList.contains('map-cell') && session.flags.has(session.index)) {
+          session.demoReturned = true;
+        }
+        renderMain(true);
+      }
+      break;
+    case 'submit-exam': submitExam(); break;
+    case 'confirm-submit': dismissDialog(false); finishSession(); break;
+    case 'replay': replay(); break;
+    case 'export': exportRecords(); break;
+    case 'clear-records': clearRecordsDialog(); break;
+    case 'confirm-clear': clearRecords(); break;
+  }
+});
+
+document.addEventListener('change', event => {
+  if (event.target.id !== 'record-filter') return;
+  filterType = event.target.value;
+  renderMain();
+  document.querySelector('#record-filter').focus({ preventScroll: true });
+});
+
+document.addEventListener('keydown', event => {
+  if (!session || session.paused || event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (session.phase === 'control' && event.code === 'Space'
+      && (!event.target.closest('button') || event.target.dataset.action === 'respond')) {
+    event.preventDefault();
+    pressResponse();
+  } else if (session.phase === 'recall' && /^[1-9]$/.test(event.key)) {
+    event.preventDefault();
+    changeDigits(Number(event.key));
+  } else if (session.phase === 'recall' && event.key === 'Backspace') {
+    event.preventDefault();
+    changeDigits(null);
+  } else if (session.phase === 'exam' && /^[1-4]$/.test(event.key)) {
+    event.preventDefault();
+    answerQuestion(Number(event.key) - 1);
+  }
+});
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && session && !session.paused) openPause(null, true);
+});
+
+window.addEventListener('storage', event => {
+  if (event.key !== storageKey && event.key !== null) return;
+  if ((page === 'home' || page === 'records') && !overlay.open) {
+    mergeRecords();
+    renderMain();
+  }
+});
+
+showPage('home');
+</script>
+</body>
+</html>
